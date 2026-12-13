@@ -1,0 +1,7 @@
+Application opened
+waited for 3seconds
+Login Completed
+waited for 3seconds
+Employee added
+waited for 3seconds
+Logout Completed
