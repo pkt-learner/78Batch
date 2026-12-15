@@ -12,4 +12,5 @@ test('TC001_Login_Logout', async({page})=>{
     await obj.login();
     await obj.waitStmt();
     await obj.logout();
+    console.log("TC001 test completed");
 })
